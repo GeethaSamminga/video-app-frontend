@@ -23,7 +23,7 @@ export default function Upload() {
   const [error, setError] = useState('');
 
   useEffect(() => {
-    const socket = io('http://localhost:5000');
+    const socket = io('https://video-app-backend-ejsc.onrender.com');
     socket.emit('join', user._id);
     socket.on('processing', () => setPhase('processing'));
     socket.on('processing_done', ({ status, details }) => {

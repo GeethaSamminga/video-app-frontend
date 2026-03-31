@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: 'http://localhost:5000/api',
+  baseURL: 'https://video-app-backend-ejsc.onrender.com/api',
 });
 
 // Before every request, read the token from localStorage and attach it
